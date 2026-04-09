@@ -31,7 +31,7 @@ public class Insert_Test2 {
         }catch(SQLException e){
             e.printStackTrace();
         }finally{
-
+            JdbcUtil.close(conn, ps, null);
         }
     }
 }
